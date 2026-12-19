@@ -1,0 +1,3 @@
+# Local development only. Copy to .dev.vars (gitignored) and change both values.
+MONITOR_PASSWORD=phosphor
+SESSION_SECRET=change-me-to-a-long-random-string
